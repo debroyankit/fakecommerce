@@ -12,6 +12,6 @@ public class CreateProductRequestDto {
     private String description;
     private String image;
     private BigDecimal price;
-    private String category;
+    private Long categoryId;        
     private String rating;
 }

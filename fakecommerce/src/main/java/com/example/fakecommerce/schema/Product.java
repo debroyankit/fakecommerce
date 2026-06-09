@@ -11,11 +11,7 @@ import lombok.*;
 @Entity
 @Table(name = "products")
 
-public class Product {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+public class Product extends BaseEntity {
 
     @Column(nullable = false)
     private String title;
@@ -26,8 +22,11 @@ public class Product {
     @Column(nullable = false)
     private BigDecimal price;
 
+    @ManyToOne(fetch = FetchType.LAZY)      // ← was: private String category
+    @JoinColumn(name = "category_id", nullable = false)
+    private Category category;
+
     private String image;
-    private String category;
     private String rating;
 
 }

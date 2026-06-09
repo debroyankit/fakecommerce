@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import lombok.RequiredArgsConstructor;
 import com.example.fakecommerce.services.ProductService;
 import com.example.fakecommerce.schema.Product;
-import com.example.fakecommerce.dtos.CreateProductRequestDto;
+import com.example.fakecommerce.dtos.*;
 import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/v1/products")
@@ -15,10 +15,10 @@ public class ProductController {
 
     private final ProductService productService;
 
-    @GetMapping
-    public List<Product> getAllProducts() {
-        return productService.getAllProducts();
-    }
+    // @GetMapping
+    // public List<Product> getAllProducts() {
+    //     return productService.getAllProducts();
+    // }
 
     @PostMapping
     public Product createProduct(@RequestBody CreateProductRequestDto requestDto) {
@@ -30,14 +30,20 @@ public class ProductController {
         productService.deleteProduct(id);
     }
 
-    @GetMapping("/search")
-    public List<Product> getProductsByCategory(@RequestParam("categoryName") String category) {
-        return productService.getProductsByCategory(category);
+
+    @GetMapping
+    public List<GetProductResponseDto> getAllProducts() {       
+        return productService.getAllProducts();
     }
 
-    @GetMapping("/categories")
-    public List<String> getAllCategories() {
-        return productService.getAllCategories();
+    @GetMapping("/{id}")
+    public GetProductResponseDto getProductById(@PathVariable Long id) {
+        return productService.getProductById(id);
+    }
+
+    @GetMapping("/{id}/details")                              
+    public GetProductWithDetailsResponseDto getProductWithDetailsById(@PathVariable Long id) {
+        return productService.getProductWithDetailsById(id);
     }
     
 }
