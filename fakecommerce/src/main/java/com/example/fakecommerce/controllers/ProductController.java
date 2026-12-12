@@ -7,6 +7,7 @@ import lombok.RequiredArgsConstructor;
 import com.example.fakecommerce.services.ProductService;
 import com.example.fakecommerce.schema.Product;
 import com.example.fakecommerce.dtos.*;
+
 import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/v1/products")
