@@ -1,6 +1,9 @@
 package com.example.fakecommerce.controllers;
 
 import java.util.List;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import com.example.fakecommerce.dtos.CreateCategoryRequestDto;
@@ -16,8 +19,9 @@ public class CategoryController {
     private final CategoryService categoryService;
 
     @PostMapping
-    public Category createCategory(@RequestBody CreateCategoryRequestDto requestDto) {
-        return categoryService.createCategory(requestDto);
+    public ResponseEntity<Category> createCategory(@RequestBody CreateCategoryRequestDto requestDto) {
+        
+        return ResponseEntity.status(HttpStatus.CREATED).body(categoryService.createCategory(requestDto));
     }
 
     @GetMapping
