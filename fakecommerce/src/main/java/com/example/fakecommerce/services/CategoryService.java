@@ -19,6 +19,7 @@ public class CategoryService {
         Category newCategory = Category.builder()
             .name(requestDto.getName())
             .build();
+
         return categoryRepository.save(newCategory);
     }
 
@@ -28,10 +29,12 @@ public class CategoryService {
 
     public Category getCategoryById(Long id) {
         return categoryRepository.findById(id)
-            .orElseThrow(() -> new ResourceNotFoundException("category with id"+id+" not found"));
+            .orElseThrow(() -> new ResourceNotFoundException("Category with id " + id + " not found"));
     }
 
     public void deleteCategory(Long id) {
-        categoryRepository.deleteById(id);
+        Category category = categoryRepository.findById(id)
+            .orElseThrow(() -> new ResourceNotFoundException("Category with id " + id + " not found"));
+        categoryRepository.delete(category);
     }
 }
