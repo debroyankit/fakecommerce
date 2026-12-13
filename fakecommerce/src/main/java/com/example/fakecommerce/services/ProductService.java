@@ -88,7 +88,7 @@ public class ProductService {
     }
 
     public List<Product> getProductsByCategory(String category) {
-        return productRepository.findByCategory(category);
+        return productRepository.findByCategory_Name(category);
     }
 
     public List<String> getAllCategories() {
