@@ -1,0 +1,101 @@
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\logs\newrelic_agent.log
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: JRE vendor Oracle Corporation version 25.0.3
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 25.0.3+9-LTS-195
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: Agent Host: DESKTOP-EHTU8B7 IP: 192.168.1.68
+2026-12-17T00:14:46,714+0530 [13120 3] com.newrelic INFO: New Relic Agent v9.6.0 is initializing...
+2026-12-17T00:14:46,735+0530 [13120 3] com.newrelic INFO: AgentCollectionFactory: Using Caffeine 3.x for Java 25
+2026-12-17T00:14:47,976+0530 [13120 36] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-12-17T00:14:49,143+0530 [13120 3] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-12-17T00:14:49,145+0530 [13120 3] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-12-17T00:14:49,145+0530 [13120 3] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:14:49,145+0530 [13120 3] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:14:49,177+0530 [13120 3] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-12-17T00:14:49,538+0530 [13120 3] com.newrelic INFO: Setting audit_mode to false
+2026-12-17T00:14:49,760+0530 [13120 3] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\.\newrelic.yml
+2026-12-17T00:14:49,769+0530 [13120 3] com.newrelic INFO: New Relic Agent v9.6.0 has started
+2026-12-17T00:14:49,770+0530 [13120 3] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2077d4de
+2026-12-17T00:14:49,770+0530 [13120 3] com.newrelic INFO: Premain startup complete in 4,002ms
+2026-12-17T00:14:49,773+0530 [13120 3] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-12-17T00:14:49,777+0530 [13120 25] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-12-17T00:14:49,780+0530 [13120 25] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
+2026-12-17T00:16:29,816+0530 [19736 3] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\logs\newrelic_agent.log
+2026-12-17T00:16:29,817+0530 [19736 3] com.newrelic INFO: JRE vendor Oracle Corporation version 25.0.3
+2026-12-17T00:16:29,817+0530 [19736 3] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 25.0.3+9-LTS-195
+2026-12-17T00:16:29,817+0530 [19736 3] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-12-17T00:16:29,817+0530 [19736 3] com.newrelic INFO: Agent Host: DESKTOP-EHTU8B7 IP: 192.168.1.68
+2026-12-17T00:16:29,817+0530 [19736 3] com.newrelic INFO: New Relic Agent v9.6.0 is initializing...
+2026-12-17T00:16:29,827+0530 [19736 3] com.newrelic INFO: AgentCollectionFactory: Using Caffeine 3.x for Java 25
+2026-12-17T00:16:30,318+0530 [19736 36] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-12-17T00:16:31,136+0530 [19736 3] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-12-17T00:16:31,138+0530 [19736 3] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-12-17T00:16:31,138+0530 [19736 3] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:16:31,138+0530 [19736 3] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:16:31,141+0530 [19736 3] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-12-17T00:16:31,318+0530 [19736 3] com.newrelic INFO: Setting audit_mode to false
+2026-12-17T00:16:31,448+0530 [19736 3] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\.\newrelic.yml
+2026-12-17T00:16:31,454+0530 [19736 3] com.newrelic INFO: New Relic Agent v9.6.0 has started
+2026-12-17T00:16:31,454+0530 [19736 3] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@4926097b
+2026-12-17T00:16:31,454+0530 [19736 3] com.newrelic INFO: Premain startup complete in 2,508ms
+2026-12-17T00:16:31,456+0530 [19736 3] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-12-17T00:16:35,939+0530 [19736 59] com.newrelic INFO: Server Info: Apache Tomcat/11.0.21
+2026-12-17T00:16:37,841+0530 [19736 59] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToParams.
+2026-12-17T00:16:37,841+0530 [19736 59] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToSql.
+2026-12-17T00:16:46,459+0530 [19736 55] com.newrelic INFO: Host name is DESKTOP-EHTU8B7, display host DESKTOP-EHTU8B7 for application My Application
+2026-12-17T00:16:46,460+0530 [19736 55] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-12-17T00:16:47,607+0530 [19736 55] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-12-17T00:16:49,457+0530 [19736 55] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-12-17T00:16:49,458+0530 [19736 55] com.newrelic INFO: Agent run id: BTVzSeiefo8FAHzgxiFO8P5rItzgAAIBAAAnIQEAAE0YAgQhTvHnAwAFOS42LjAAD0RFU0tUT1AtRUhUVThCNwAOTXkgQXBwbGljYXRpb24
+2026-12-17T00:16:49,458+0530 [19736 55] com.newrelic INFO: Agent 19736@DESKTOP-EHTU8B7/My Application connected to collector.newrelic.com:443
+2026-12-17T00:16:49,458+0530 [19736 55] com.newrelic INFO: Reporting to: https://one.newrelic.com/redirect/entity/ODE4NDAwNnxBUE18QVBQTElDQVRJT058NTU4ODIxODYz
+2026-12-17T00:16:49,460+0530 [19736 55] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-12-17T00:16:49,460+0530 [19736 55] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-12-17T00:16:49,460+0530 [19736 55] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-12-17T00:16:49,462+0530 [19736 55] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-12-17T00:16:49,462+0530 [19736 55] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-12-17T00:16:49,462+0530 [19736 55] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-12-17T00:16:49,489+0530 [19736 84] com.newrelic.agent.config.ConfigServiceImpl WARN: yml file config key is not valid
+2026-12-17T00:16:49,490+0530 [19736 84] com.newrelic.agent.config.ConfigServiceImpl WARN: yml file config key is not valid
+2026-12-17T00:16:49,816+0530 [19736 55] com.newrelic INFO: Real user monitoring is enabled for application My Application. Auto instrumentation is enabled.
+2026-12-17T00:16:49,817+0530 [19736 55] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-12-17T00:16:49,818+0530 [19736 55] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-12-17T00:18:06,602+0530 [6628 3] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\logs\newrelic_agent.log
+2026-12-17T00:18:06,602+0530 [6628 3] com.newrelic INFO: JRE vendor Oracle Corporation version 25.0.3
+2026-12-17T00:18:06,602+0530 [6628 3] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 25.0.3+9-LTS-195
+2026-12-17T00:18:06,602+0530 [6628 3] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-12-17T00:18:06,603+0530 [6628 3] com.newrelic INFO: Agent Host: DESKTOP-EHTU8B7 IP: 192.168.1.68
+2026-12-17T00:18:06,603+0530 [6628 3] com.newrelic INFO: New Relic Agent v9.6.0 is initializing...
+2026-12-17T00:18:06,613+0530 [6628 3] com.newrelic INFO: AgentCollectionFactory: Using Caffeine 3.x for Java 25
+2026-12-17T00:18:07,529+0530 [6628 36] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-12-17T00:18:08,858+0530 [6628 3] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-12-17T00:18:08,859+0530 [6628 3] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-12-17T00:18:08,859+0530 [6628 3] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:18:08,859+0530 [6628 3] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-12-17T00:18:08,864+0530 [6628 3] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-12-17T00:18:09,423+0530 [6628 3] com.newrelic INFO: Setting audit_mode to false
+2026-12-17T00:18:09,556+0530 [6628 3] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\fakecommerce\fakecommerce\newrelic\.\newrelic.yml
+2026-12-17T00:18:09,561+0530 [6628 3] com.newrelic INFO: New Relic Agent v9.6.0 has started
+2026-12-17T00:18:09,562+0530 [6628 3] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@4926097b
+2026-12-17T00:18:09,562+0530 [6628 3] com.newrelic INFO: Premain startup complete in 4,078ms
+2026-12-17T00:18:09,563+0530 [6628 3] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-12-17T00:18:14,731+0530 [6628 59] com.newrelic INFO: Server Info: Apache Tomcat/11.0.21
+2026-12-17T00:18:17,199+0530 [6628 59] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToParams.
+2026-12-17T00:18:17,200+0530 [6628 59] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToSql.
+2026-12-17T00:18:24,567+0530 [6628 55] com.newrelic INFO: Host name is DESKTOP-EHTU8B7, display host DESKTOP-EHTU8B7 for application SpringBootFakeCommerceDev
+2026-12-17T00:18:24,568+0530 [6628 55] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-12-17T00:18:25,916+0530 [6628 55] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-12-17T00:18:28,457+0530 [6628 55] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-12-17T00:18:28,457+0530 [6628 55] com.newrelic INFO: Agent run id: BSj4n3rmD3UxAHzgxiFO7oRrIt1YAAIBAAAnIQEAABnkAgQhTvTsAwAFOS42LjAAD0RFU0tUT1AtRUhUVThCNwAZU3ByaW5nQm9vdEZha2VDb21tZXJjZURldg
+2026-12-17T00:18:28,458+0530 [6628 55] com.newrelic INFO: Agent 6628@DESKTOP-EHTU8B7/SpringBootFakeCommerceDev connected to collector.newrelic.com:443
+2026-12-17T00:18:28,458+0530 [6628 55] com.newrelic INFO: Reporting to: https://one.newrelic.com/redirect/entity/ODE4NDAwNnxBUE18QVBQTElDQVRJT058NTU4ODIyNjM2
+2026-12-17T00:18:28,459+0530 [6628 55] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-12-17T00:18:28,460+0530 [6628 55] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-12-17T00:18:28,460+0530 [6628 55] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-12-17T00:18:28,461+0530 [6628 55] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-12-17T00:18:28,461+0530 [6628 55] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-12-17T00:18:28,461+0530 [6628 55] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-12-17T00:18:28,489+0530 [6628 84] com.newrelic.agent.config.ConfigServiceImpl WARN: yml file config key is not valid
+2026-12-17T00:18:28,489+0530 [6628 84] com.newrelic.agent.config.ConfigServiceImpl WARN: yml file config key is not valid
+2026-12-17T00:18:29,422+0530 [6628 55] com.newrelic INFO: Real user monitoring is enabled for application SpringBootFakeCommerceDev. Auto instrumentation is enabled.
+2026-12-17T00:18:29,422+0530 [6628 55] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-12-17T00:18:29,422+0530 [6628 55] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
